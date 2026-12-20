@@ -1,0 +1,20 @@
+# Local chronicle drafts and exports (local-first)
+notes/
+drafts/
+exports/
+*.local.md
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Node (plain node tests, no dependencies expected)
+node_modules/
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.log
+.cache/
